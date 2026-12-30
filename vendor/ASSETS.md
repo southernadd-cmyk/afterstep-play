@@ -1,0 +1,8 @@
+# Third-party art
+
+## Handheld gateway device
+
+- **Source** — [Alien Charge Blaster](https://opengameart.org/content/alien-charge-blaster) by [piacenti](https://opengameart.org/users/piacenti), 22 April 2015
+- **Licence** — [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The author asks to hear about real projects that use it.
+- **Shipped file** — `assets/device.glb`
+- **Changes** — Low-poly mesh converted to GLB, rescaled and split into barrel, coils and struts. Normal and gloss maps reduced to 1024 px, with gloss inverted to roughness. New lab materials, focusing aperture, core, collar lights and animation. The source colour map is not used.
