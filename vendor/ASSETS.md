@@ -13,3 +13,10 @@
 - **Licence** — [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). No credit is required.
 - **Shipped file** — `assets/equipment.glb`
 - **Changes** — Nine props packed into one GLB. Trim textures regraded to slate and reduced to 512 px. Kit logos and lights left out. New console screens.
+
+## Gary
+
+- **Source** — [3D male](https://opengameart.org/content/3d-male-0) by drummyfish
+- **Licence** — [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). No credit is required.
+- **Shipped file** — `assets/gary.glb`
+- **Changes** — Mesh, weights and 39 bones converted to GLB, with the texture saved as JPEG. New blue and yellow jumpsuit over a reshaped body. New poses, speech bubble and behaviour.
