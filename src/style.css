@@ -44,3 +44,19 @@ button{width:min(100%,165px);min-width:0;line-height:1.15;padding:.5em .15em}
   nav{display:flex}
   button{font-size:15px}
 }
+article dl{display:grid;grid-template-columns:auto 1fr;gap:.35em 1.1em;margin:0}
+article dt{color:#a3f6ff}
+article dd{margin:0}
+article.list{height:fit-content}
+article.list div{flex:0 1 auto}
+body.large{font-size:clamp(20px,1.9vw,28px)}
+body.large article{font-size:clamp(20px,3.4vh,31px)}
+body.large button{font-size:clamp(17px,1.5vw,24px)}
+body.large p{font-size:clamp(18px,1.9vw,28px)}
+body.large article p{font-size:inherit}
+@media(max-width:620px){article dl{font-size:16px}body.large article{font-size:20px}body.large article p,body.large article dl{font-size:18.5px;line-height:1.3}body.large p{font-size:17px}}
+@media(max-height:500px) and (orientation:landscape){body.large article.wide img{width:34%}}
+@media(max-height:500px){body.large article{font-size:17px;line-height:1.22}body.large p{font-size:16px}body.large h1{font-size:19px}}
+@media(orientation:landscape){article.wide.list img{width:46%}}
+@media(max-height:500px),(max-width:380px){article.wide.list img{display:none}}
+@media(max-width:620px){body.large article.wide.list{--pad:10px}body.large article.list dl{gap:.2em .8em}}

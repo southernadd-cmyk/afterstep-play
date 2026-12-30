@@ -1,0 +1,20 @@
+{
+  "id": "second-thoughts",
+  "version": 1,
+  "number": 4,
+  "title": "Second Thoughts",
+  "objective": "The ball is going nowhere. Fix that",
+  "layout": "gallery",
+  "spawn": [0, 9],
+  "bounds": [-4, 4, 7, 11],
+  "blocked": [[-4, 7], [4, 7]],
+  "exit": [0, 12],
+  "door": true,
+  "trayLane": -1,
+  "trayFixed": true,
+  "ballHeight": 5.15,
+  "ballLane": 1,
+  "garyEvery": 3,
+  "surfaces": ["floor-centre", "floor-right", "ceiling-left", "ceiling-right"],
+  "gates": {"blue": "floor-right", "amber": "ceiling-right"}
+}
