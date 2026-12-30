@@ -1,6 +1,7 @@
 {
   "id": "crossing",
   "version": 1,
+  "number": 2,
   "title": "Crossing",
   "objective": "Get across the oil to the exit",
   "layout": "gallery",

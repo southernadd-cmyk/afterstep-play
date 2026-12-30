@@ -19,4 +19,15 @@
 - **Source** — [3D male](https://opengameart.org/content/3d-male-0) by drummyfish
 - **Licence** — [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). No credit is required.
 - **Shipped file** — `assets/gary.glb`
-- **Changes** — Mesh, weights and 39 bones converted to GLB, with the texture saved as JPEG. New blue and yellow jumpsuit over a reshaped body. New poses, speech bubble and behaviour.
+- **Changes** — Mesh, weights and 39 bones converted to GLB, with the texture saved as JPEG. Reshaped head and body, paler skin, and new hair, glasses, shirt, tie, lab coat, trousers and badges. New poses, speech bubble and behaviour.
+
+## Lettering
+
+- **Asimovian** — by the Asimovian Project Authors, [carolinashort/asimovian](https://github.com/carolinashort/asimovian). Titles, headings and Pringle signs.
+- **Iceland** — by [Cyreal](http://www.cyreal.org). Room numbers and signs.
+- **Licence** — [SIL Open Font License 1.1](https://openfontlicense.org), in `Asimovian-OFL.txt` and `Iceland-OFL.txt`. Both ship unchanged in `assets/fonts/`.
+
+## Story and posters
+
+- The story and the six posters in `assets/posters/` are the project owner's own, made for this game.
+- The posters are resized and saved as WebP. Nothing in the pictures is changed.

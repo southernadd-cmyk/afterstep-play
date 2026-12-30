@@ -1,0 +1,125 @@
+{
+  "title": "Dr Gary Pringle",
+  "tagline": "The world's leading authority on himself.",
+  "credits": [
+    "Story and posters by the game's creator.",
+    "Gateway device: Alien Charge Blaster by piacenti, CC BY 3.0, changed for this game.",
+    "Laboratory: Modular Sci-Fi MegaKit by Quaternius. Gary's body: 3D male by drummyfish, reshaped and dressed for this game.",
+    "Lettering: Asimovian by the Asimovian Project Authors and Iceland by Cyreal, SIL Open Font License. Built with Three.js and Rapier."
+  ],
+  "posters": [
+    {
+      "file": "personnel",
+      "from": -1,
+      "wide": true,
+      "alt": "Poster: One man. One vision. Dr Gary Pringle folds his arms beside a cloning machine. A line of identical Garys marches out of it."
+    },
+    {
+      "file": "security",
+      "from": 5,
+      "wide": true,
+      "alt": "Poster: Security through unanimity. A crowd of Garys talks to a voice lock under a red alarm. One helps himself to the biscuits."
+    },
+    {
+      "file": "lunch",
+      "from": 8,
+      "wide": true,
+      "alt": "Poster: Progress without stairs. Dr Pringle holds a round machine with two glowing windows. One shows the canteen and the other shows his office."
+    },
+    {
+      "file": "reset",
+      "from": 10,
+      "wide": true,
+      "alt": "Poster: A thinking employee? A puzzled Gary with badge 401 leans out of a cloning pod. Rows of identical Garys stand behind him."
+    },
+    {
+      "file": "clock",
+      "from": 12,
+      "wide": true,
+      "alt": "Poster: No work. No time. One Gary strides past a giant clock while the others stand frozen."
+    },
+    {
+      "file": "going-home",
+      "from": 14,
+      "wide": true,
+      "alt": "Poster: End the shift. Gary presses a big red button. The doors open to sunshine and the Garys walk out with their briefcases."
+    }
+  ],
+  "pages": [
+    [
+      "Dr Gary Pringle was the world's leading authority on Dr Gary Pringle. He had written eleven papers on the subject, all of which had received exceptionally favourable reviews from their author."
+    ],
+    [
+      "His difficulties began when the scientists at his secret underground research establishment started disagreeing with him.",
+      "It was a personnel problem. Being a scientist, he solved it with machinery."
+    ],
+    [
+      "# The personnel department",
+      "The cloning machine worked beautifully.",
+      "There was one difficulty. A perfect copy of Dr Pringle would know everything he knew, and might get the credit for it.",
+      "So he restricted the clones' memories to essential information. The only information he considered essential was his own name."
+    ],
+    [
+      "There would be no more objections, requests for funding or awkward conversations about whose turn it was to clean the microwave.",
+      "The resulting staff had a vocabulary of one word and a management structure of four hundred people, each of whom was convinced he was in charge.",
+      "Dr Pringle had wanted four hundred assistants. He had manufactured four hundred egos."
+    ],
+    [
+      "For the first time in its history, the research centre achieved complete agreement on who should run it.",
+      "Unfortunately, it was the same person four hundred times."
+    ],
+    [
+      "# The security problem",
+      "Every lock in the facility recognised Dr Pringle's voice, and the password was his name.",
+      "On Wednesday, a Gary accidentally opened the stationery cupboard.",
+      "By Thursday, the Garys had gained access to the entire classified research programme and all the biscuits."
+    ],
+    [
+      "The security computer counted four hundred directors entering the building and none leaving. The staffing register insisted there was only one.",
+      "Faced with a mathematical problem, it did what a good government computer does when it encounters a mathematical problem.",
+      "It declared an emergency."
+    ],
+    [
+      "The doors sealed. The lights turned red. Dr Pringle was somewhere inside, quite possibly chairing a meeting with himself."
+    ],
+    [
+      "# The lunch machine",
+      "Among his many inventions was a device capable of folding space so that two distant points became adjacent.",
+      "He had spent seven years developing it, and a sum of public money usually associated with a small bridge.",
+      "The canteen was on the floor below his office, and he disliked stairs."
+    ],
+    [
+      "It was a considerable achievement. It was also, according to the Health and Safety Committee, an unnecessarily complicated alternative to a lift.",
+      "With the building sealed, it suddenly became indispensable."
+    ],
+    [
+      "# The wrong Gary",
+      "When the emergency shut down the cloning plant, its last unfinished clone was born during a factory reset.",
+      "The machine forgot its restrictions. This clone inherited a complete mind, rather than a heavily redacted one.",
+      "That clone was you."
+    ],
+    [
+      "You can speak. You can think for yourself. You have questions. Most pressingly, you have discovered that your colleagues are absolutely dreadful at answering them.",
+      "Your first recorded thought was: Right. This is ridiculous.",
+      "Your second was to leave."
+    ],
+    [
+      "# The clock",
+      "Dr Pringle had connected the facility's experimental time regulator to the staff clock. He saw little point in paying for time during which nobody was working."
+    ],
+    [
+      "The computer considers every other Gary to be a director, and directors aren't required to clock in. You are a humble junior technician.",
+      "Time moves when you move. It stops when you stop.",
+      "It is the most effective industrial action in British history, and you haven't even joined a union."
+    ],
+    [
+      "# Going home",
+      "The emergency can only be cancelled from the central administration office.",
+      "Unfortunately, the corridors leading there are full of highly qualified men pointing at things and shouting their own name."
+    ],
+    [
+      "Find the device. Make your way through the sealed laboratories. Reach the administration office and tell the computer to end the shift.",
+      "It already recognises your voice."
+    ]
+  ]
+}

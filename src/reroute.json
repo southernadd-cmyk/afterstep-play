@@ -1,6 +1,7 @@
 {
   "id": "reroute",
   "version": 1,
+  "number": 1,
   "title": "Reroute",
   "objective": "Send the ball to the jammed tray",
   "layout": "gallery",
