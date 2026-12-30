@@ -1,0 +1,15 @@
+{
+  "id": "reroute",
+  "version": 1,
+  "title": "Reroute",
+  "objective": "Send the ball to the jammed tray",
+  "layout": "gallery",
+  "spawn": [0, 9],
+  "bounds": [-4, 4, 7, 11],
+  "blocked": [[-4,7],[4,7]],
+  "trayLane": 1,
+  "trayFixed": true,
+  "ballHeight": 5.15,
+  "garyEvery": 3,
+  "surfaces": ["floor-left","floor-centre","floor-right","ceiling-left","ceiling-right","wall-left","wall-right"]
+}
