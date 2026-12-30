@@ -1,0 +1,19 @@
+{
+  "id": "crossing",
+  "version": 1,
+  "title": "Crossing",
+  "objective": "Get across the oil to the exit",
+  "layout": "gallery",
+  "spawn": [0, 11],
+  "bounds": [-4, 4, -2, 11],
+  "blocked": [],
+  "spill": [0, 6],
+  "exit": [3, -1],
+  "trayLane": -1,
+  "trayFixed": true,
+  "ballHeight": 5.15,
+  "ballHeld": true,
+  "garyEvery": 3,
+  "surfaces": ["door-near","door-far"],
+  "gates": {"amber": "door-far"}
+}

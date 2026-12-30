@@ -1,6 +1,6 @@
 # Vault 108
 
-Two playable chambers for browser and switch testing: Calibration and Reroute. Formerly AFTERSTEP.
+Three playable chambers for browser and switch testing: Calibration, Reroute and Crossing. Formerly AFTERSTEP.
 
 Laboratory equipment is adapted from the [Modular Sci-Fi MegaKit](https://opengameart.org/content/modular-sci-fi-megakit) by Quaternius, CC0.
 
