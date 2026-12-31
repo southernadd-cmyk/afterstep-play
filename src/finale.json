@@ -1,0 +1,20 @@
+{
+  "pages": [
+    {
+      "poster": "security",
+      "text": [
+        "The computer already recognises your voice.",
+        "You are simply the first employee in the building capable of saying anything useful to it.",
+        "The system checks its records, concludes that you are indeed Dr Pringle, and asks if you would like to end the shift for all four hundred and one employees."
+      ]
+    },
+    {
+      "poster": "going-home",
+      "text": [
+        "“Yes,” you say.",
+        "The doors open.",
+        "At last, you have discovered a second word with which to bring an entire organisation to its knees."
+      ]
+    }
+  ]
+}
