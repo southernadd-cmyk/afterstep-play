@@ -13,7 +13,7 @@ p{margin:0 0 1.3vh;text-shadow:0 1px 5px #000,0 0 6px #000}
 nav{display:flex;justify-content:center;gap:clamp(4px,1vw,16px)}
 button{pointer-events:auto;min-height:44px;padding:.65em 0;width:min(17.5vw,165px);font:inherit;border:1px solid #78949d;border-radius:6px;background:#10232ded;color:inherit}
 button:disabled{color:#a1b0b4;background:#172229d9;border-color:#47585d}
-button:enabled:hover,button:focus-visible,button.selected{background:#a3f6ff;color:#071620;outline:2px solid white;outline-offset:2px}
+button:enabled:hover,button:focus-visible,button.selected{background:var(--hi,#a3f6ff);color:#071620;outline:2px solid white;outline-offset:2px}
 @media(max-width:520px){h1{font-size:1em}button{font-size:14px}output{font-size:14px}small{font-size:13px}}
 @media(max-height:500px){header,footer{padding-top:4px;padding-bottom:6px;background:#07131bc9}small{display:none}h1{font-size:1em;margin:0}p{font-size:14px;margin:0 0 3px}button{padding:0}}
 article{--stage:calc(97vh - clamp(120px,19vh,190px));--pad:clamp(10px,2.2vh,22px);position:fixed;inset:3vh 0 auto;margin:0 auto;width:fit-content;max-width:min(94vw,1240px);max-height:var(--stage);display:flex;align-items:center;gap:clamp(14px,2.4vw,40px);padding:var(--pad) clamp(14px,2vw,34px) var(--pad) var(--pad);background:#07131bed;border:1px solid #78949d;border-radius:10px;font-weight:500;font-size:clamp(17px,2.9vh,26px);line-height:1.42}
@@ -106,3 +106,14 @@ article.certificate p:nth-of-type(2){margin-top:.9em;padding-top:.7em;border-top
 .tags i{width:0;height:0;border:.42em solid transparent;border-left:.7em solid;border-right-width:0}
 body.large .tags{font-size:clamp(17px,1.5vw,22px)}
 body.story .tags{display:none}
+/* High contrast, when the Hub asks for it: solid black behind every word. */
+body.contrast{color:#fff}
+body.contrast header{background:#000;padding-bottom:clamp(6px,1.4vh,16px)}
+body.contrast footer{background:#000}
+body.contrast button{background:#000;border:2px solid #fff}
+body.contrast button:disabled{color:#c4c4c4;border-color:#8a8a8a}
+body.contrast button:enabled:hover,body.contrast button:focus-visible,body.contrast button.selected{background:var(--hi,#a3f6ff);color:#000;outline:3px solid #fff}
+body.contrast article:not(.certificate){background:#000;border:2px solid #fff}
+body.contrast small,body.contrast article:not(.certificate) h2,body.contrast article dt{color:var(--hi,#a3f6ff)}
+body.contrast .tags>span{background:#000;color:#fff}
+@media(forced-colors:active){button.selected,button:focus-visible{forced-color-adjust:none;background:Highlight;color:HighlightText;outline:3px solid HighlightText}}

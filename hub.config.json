@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "dr-gary-pringle",
+  "title": "Dr Gary Pringle",
+  "description": "First-person puzzles with gateways, falling Garys and echoes of yourself. 36 rooms, one turn at a time, with no time limits.",
+  "version": "1.0.0",
+  "launchPath": "./",
+  "image": "cover.webp",
+  "standalone": true,
+  "profileSaves": 1,
+  "hubs": { "switch": true, "benny": false }
+}
