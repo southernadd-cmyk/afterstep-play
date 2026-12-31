@@ -1,0 +1,22 @@
+{
+  "id": "shift-change",
+  "version": 1,
+  "number": 15,
+  "title": "Shift Change",
+  "objective": "Land on the ferry while it is empty",
+  "layout": "gallery",
+  "spawn": [0, 11],
+  "bounds": [-4, 4, -2, 11],
+  "blocked": [],
+  "spill": [-2, 6],
+  "exit": [4, 0],
+  "leap": true,
+  "ferry": {"stops": [1, 2, 3, 4, 4, 3, 2, 1], "taken": 4},
+  "trayLane": -1,
+  "trayFixed": true,
+  "ballHeight": 5.15,
+  "ballHeld": true,
+  "garyEvery": 3,
+  "surfaces": ["floor-near", "ceiling-near", "wall-low"],
+  "gates": {"amber": "wall-low"}
+}
