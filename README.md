@@ -1,6 +1,6 @@
 # Dr Gary Pringle
 
-A first-person puzzle game for one or two switches, with an opening story and seven playable chambers: First Steps, Calibration, Reroute, Second Thoughts, Crossing, Handover and Dead Weight.
+A first-person puzzle game for one or two switches, with an opening story and eight playable chambers: First Steps, Calibration, Reroute, Second Thoughts, Crossing, Handover, Dead Weight and Return Fire.
 
 The story and posters are the game's own.
 

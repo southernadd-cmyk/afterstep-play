@@ -1,0 +1,20 @@
+{
+  "id": "return-fire",
+  "version": 1,
+  "number": 8,
+  "title": "Return Fire",
+  "objective": "Make the launcher shoot itself",
+  "layout": "gallery",
+  "spawn": [0, 9],
+  "bounds": [-4, 4, 7, 11],
+  "blocked": [[-4, 7], [4, 7]],
+  "exit": [0, 12],
+  "door": true,
+  "launcher": {"lane": -1, "every": 3},
+  "trayLane": 1,
+  "trayFixed": true,
+  "ballHeight": 5.15,
+  "ballHeld": true,
+  "garyEvery": 3,
+  "surfaces": ["floor-left", "floor-right", "ceiling-right", "hanging-right"]
+}
