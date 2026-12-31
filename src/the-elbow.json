@@ -1,0 +1,21 @@
+{
+  "id": "the-elbow",
+  "version": 1,
+  "number": 14,
+  "title": "The Elbow",
+  "objective": "Turn in mid-air to reach the exit",
+  "layout": "gallery",
+  "spawn": [0, 11],
+  "bounds": [-4, 4, -2, 11],
+  "blocked": [],
+  "spill": [-2, 6],
+  "exit": [0, 3],
+  "leap": true,
+  "trayLane": -1,
+  "trayFixed": true,
+  "ballHeight": 5.15,
+  "ballHeld": true,
+  "garyEvery": 3,
+  "surfaces": ["floor-near", "ceiling-near", "wall-low", "hanging-mid", "wall-back"],
+  "gates": {"amber": "wall-low"}
+}
