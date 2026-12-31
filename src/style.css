@@ -77,3 +77,14 @@ body.large article p{font-size:inherit}
   body article.list:has(dt:nth-of-type(9)) h2{margin-bottom:.2em}
   body article.list dl:has(dt:nth-of-type(9)){font-size:15.5px;line-height:1.2;gap:.12em .7em}
 }
+/* The certificate is a sheet of paper, not a screen. */
+article.certificate{background:#f8f4e6;color:#19252b;border:3px double #19252b;outline:8px solid #f8f4e6;border-radius:2px;height:fit-content;width:min(88vw,34em);margin-top:8px;text-align:center;padding:clamp(12px,4vh,40px) clamp(16px,4vw,56px)}
+article.certificate h2{color:#19252b}
+article.certificate p:nth-of-type(n+2){font:400 1.25em/1.15 Iceland,system-ui;margin-top:.35em}
+article.certificate p:nth-of-type(2){margin-top:.9em;padding-top:.7em;border-top:2px solid #19252b}
+@media(max-height:500px){
+  body article.certificate{padding:7px 18px}
+  article.certificate p:nth-of-type(n+2){font-size:1.1em;margin-top:.15em}
+  article.certificate p:nth-of-type(2){margin-top:.45em;padding-top:.35em}
+}
+@media(max-height:340px) and (max-width:640px){body.large article{font-size:15px;line-height:1.15}body.large article p+p{margin-top:.25em}body.large article:not(.certificate){--pad:6px}body.large article:not(.certificate) h2{font-size:1.15em;margin-bottom:.15em}body.large article.wide:not(.list) img{width:28%}}

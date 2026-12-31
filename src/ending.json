@@ -1,0 +1,38 @@
+{
+  "pages": [
+    {
+      "poster": "clock",
+      "text": [
+        "# Induction complete",
+        "Beyond the last door is a corridor, a potted plant and a small sign. It thanks you for completing the staff induction course.",
+        "You had assumed you were escaping."
+      ]
+    },
+    {
+      "poster": "security",
+      "text": [
+        "In the history of the research centre, nobody else has ever finished it.",
+        "The other four hundred were excused on arrival. They had all signed in as the director."
+      ]
+    },
+    {
+      "certificate": true,
+      "text": [
+        "# Certificate of induction",
+        "This is to certify that Gary 401, junior technician, can walk, wait, fold space, carry a colleague and be in two places at once.",
+        "Signed, Dr Gary Pringle.",
+        "Countersigned, Dr Gary Pringle.",
+        "Witnessed, Dr Gary Pringle."
+      ]
+    },
+    {
+      "poster": "reset",
+      "text": [
+        "# Your first day",
+        "The security computer has updated its records. The building now contains four hundred directors and one member of staff.",
+        "The administration office is still a long way off, and everybody in between would like a word with you.",
+        "It will be the same word."
+      ]
+    }
+  ]
+}
