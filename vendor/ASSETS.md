@@ -31,3 +31,9 @@
 
 - The story and the six posters in `assets/posters/` are the project owner's own, made for this game.
 - The posters are resized and saved as WebP. Nothing in the pictures is changed.
+
+## Steel exit door
+
+`assets/door.glb` is adapted from [Abandoned Steel Lab Door](https://www.summerengine.com/asset-store/abandoned-steel-lab-door-2030d27f) by dakota lkhy, Summer Engine Asset Store. Marked Free, which the store [defines as CC0](https://docs.summerengine.com/art-system/licensing). Made with a text-to-3D generator.
+
+- **Changes** — the door is cut free of its frame so it can swing, simplified from 498,000 triangles to 13,000, and its colour map is reduced to 2048 pixels.

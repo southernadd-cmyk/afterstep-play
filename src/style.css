@@ -60,3 +60,13 @@ body.large article p{font-size:inherit}
 @media(orientation:landscape){article.wide.list img{width:46%}}
 @media(max-height:500px),(max-width:380px){article.wide.list img{display:none}}
 @media(max-width:620px){body.large article.wide.list{--pad:10px}body.large article.list dl{gap:.2em .8em}}
+/* Seven rooms or more on a short screen: two rows of buttons under a two-column list. */
+@media(max-height:500px) and (min-width:500px){
+  nav:has(button:nth-child(8)){display:grid;grid-template-columns:repeat(4,1fr);gap:4px 8px}
+  nav:has(button:nth-child(8)) button{width:100%}
+  article.list dl:has(dt:nth-of-type(7)){grid-template-columns:auto auto auto auto;gap:.3em .9em}
+}
+@media(max-height:500px) and (min-width:500px) and (max-width:640px){
+  article.list:has(dt:nth-of-type(7)) h2{display:none}
+  body article.list dl:has(dt:nth-of-type(7)){font-size:13px;line-height:1.25;gap:.25em .7em}
+}
