@@ -70,3 +70,10 @@ body.large article p{font-size:inherit}
   article.list:has(dt:nth-of-type(7)) h2{display:none}
   body article.list dl:has(dt:nth-of-type(7)){font-size:13px;line-height:1.25;gap:.25em .7em}
 }
+/* Nine rooms and Back make two rows of five, and a tighter list on narrow phones. */
+@media(max-height:500px) and (min-width:500px){nav:has(button:nth-child(10)){grid-template-columns:repeat(5,1fr)}}
+@media(max-width:400px) and (max-height:700px){
+  body article.list:has(dt:nth-of-type(9)){--pad:8px}
+  body article.list:has(dt:nth-of-type(9)) h2{margin-bottom:.2em}
+  body article.list dl:has(dt:nth-of-type(9)){font-size:15.5px;line-height:1.2;gap:.12em .7em}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "echo",
+  "version": 1,
+  "number": 9,
+  "title": "Echo",
+  "objective": "Be in two places at once",
+  "layout": "gallery",
+  "spawn": [0, 9],
+  "bounds": [-3, 3, 2, 11],
+  "blocked": [],
+  "exit": [0, 12],
+  "door": true,
+  "plate": [2, 2],
+  "echo": true,
+  "trayLane": -1,
+  "trayFixed": true,
+  "ballHeight": 5.15,
+  "ballHeld": true,
+  "garyEvery": 3
+}
