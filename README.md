@@ -13,3 +13,5 @@ The Garys are adapted from [3D male](https://opengameart.org/content/3d-male-0) 
 Lettering is Asimovian and Iceland, both [SIL Open Font License](https://openfontlicense.org).
 
 The exit doors are adapted from [Abandoned Steel Lab Door](https://www.summerengine.com/asset-store/abandoned-steel-lab-door-2030d27f) by dakota lkhy, CC0.
+
+The lab furniture is adapted from the [Sci-Fi Interior Free Pack](https://readymademodels.itch.io/scifi-interior-free-sampler) by Ready Made Models. It is part of this game and is not offered for reuse.

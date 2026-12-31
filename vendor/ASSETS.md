@@ -37,3 +37,10 @@
 `assets/door.glb` is adapted from [Abandoned Steel Lab Door](https://www.summerengine.com/asset-store/abandoned-steel-lab-door-2030d27f) by dakota lkhy, Summer Engine Asset Store. Marked Free, which the store [defines as CC0](https://docs.summerengine.com/art-system/licensing). Made with a text-to-3D generator.
 
 - **Changes** — the door is cut free of its frame so it can swing, simplified from 498,000 triangles to 13,000, and its colour map is reduced to 2048 pixels.
+
+## Lab furniture
+
+`assets/props.bin` holds a medical bed, server rack, storage shelf, extinguisher and mug by [Ready Made Models](https://readymademodels.itch.io/scifi-interior-free-sampler), Sci-Fi Interior Free Pack. Made with AI assistance, as the author discloses.
+
+- **Licence** — "Use in unlimited personal and commercial projects (games, films, renders). No resale or redistribution of the files themselves, alone or in an asset pack." These models are part of this game and are not offered for reuse. Get them from the author.
+- **Changes** — simplified, with textures reduced to 512 pixels or less, glow removed and all five packed together. The original files are not included.
