@@ -1,6 +1,6 @@
 # Dr Gary Pringle
 
-A first-person puzzle game for one or two switches, with an opening story, a nine-room tutorial, the three rooms of chapter one and the first three rooms of chapter two. The tutorial rooms are First Steps, Calibration, Reroute, Second Thoughts, Crossing, Handover, Dead Weight, Return Fire and Echo. Chapter one is Lost Property, Borrowed Time and Second Signature. Chapter two opens with Short Measure, The Elbow and Shift Change.
+A first-person puzzle game for one or two switches, with an opening story, a nine-room tutorial, the three rooms of chapter one and chapter two. The tutorial rooms are First Steps, Calibration, Reroute, Second Thoughts, Crossing, Handover, Dead Weight, Return Fire and Echo. Chapter one is Lost Property, Borrowed Time and Second Signature. Chapter two is Short Measure, The Elbow, Shift Change and Counterweight.
 
 The story and posters are the game's own.
 

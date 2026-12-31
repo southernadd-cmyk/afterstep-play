@@ -1,0 +1,23 @@
+{
+  "id": "counterweight",
+  "version": 1,
+  "number": 16,
+  "title": "Counterweight",
+  "objective": "Throw a Gary on the plate, then follow",
+  "layout": "gallery",
+  "spawn": [0, 11],
+  "bounds": [-4, 4, -2, 11],
+  "blocked": [],
+  "spill": [-2, 6],
+  "exit": [0, 3],
+  "leap": true,
+  "plate": [4, 0],
+  "weights": [[2, 9]],
+  "trayLane": -1,
+  "trayFixed": true,
+  "ballHeight": 5.15,
+  "ballHeld": true,
+  "garyEvery": 3,
+  "surfaces": ["floor-near", "ceiling-near", "wall-low", "hanging-mid", "wall-back"],
+  "gates": {"amber": "wall-low"}
+}
