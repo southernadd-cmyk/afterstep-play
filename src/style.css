@@ -121,3 +121,6 @@ body.contrast .tags>span{background:#000;color:#fff}
 /* Character chatter never replaces the tactical status line. */
 #callout{font-size:.8em;margin:0 0 .4vh;color:#b6ebef}
 #callout:empty{margin:0}
+
+/* Keep external-reader announcements out of the visual layout. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
