@@ -1,0 +1,53 @@
+name: Verify offline playable package
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  offline-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate exact runtime files, release hash and entry pins
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {lstatSync,readFileSync,readdirSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          const sha = b => createHash('sha256').update(b).digest('hex');
+          const blob = b => createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+          const manifest = JSON.parse(readFileSync('offline-manifest.json','utf8'));
+          const config = JSON.parse(readFileSync('hub.config.json','utf8'));
+          const list = [];
+          function visit(path) {
+            assert.ok(path.length<=240 && path.split('/').every(p=>/^[A-Za-z0-9_. -]+$/.test(p)&&!p.startsWith('.')));
+            assert.doesNotMatch(path,/(^|\/)(?:tests?|node_modules|tools|scripts|saves?|private)(\/|$)/i);
+            assert.doesNotMatch(path,/\.(?:zip|rar|7z|tar|gz|map|log)$/i);
+            const s=lstatSync(path);
+            assert.ok(!s.isSymbolicLink(),'No symlink in runtime');
+            if(s.isDirectory()) { for(const p of readdirSync(path).sort()) visit(path+'/'+p);return; }
+            assert.ok(s.isFile());
+            const b=readFileSync(path);
+            assert.ok(b.length<=64*1024*1024);
+            list.push({path,bytes:b.length,sha256:sha(b)});
+          }
+          for(const root of ['index.html','hub.config.json','cover.webp','ceiling.bin','floor.bin','front.bin','rear.bin','side.bin','assets','src','vendor']) visit(root);
+          list.sort((a,b)=>a.path<b.path?-1:a.path>b.path?1:0);
+          const bytes=list.reduce((n,f)=>n+f.bytes,0);
+          assert.ok(list.length>0&&list.length<=2000&&bytes>0&&bytes<=256*1024*1024);
+          assert.deepEqual(manifest,{schemaVersion:1,gameId:'dr-gary-pringle',version:sha(JSON.stringify(list)),entry:'index.html',files:list,totalBytes:bytes});
+          assert.equal(config.id,'dr-gary-pringle');assert.equal(config.profileSaves,1);assert.equal(config.launchPath,'./');
+          assert.equal(sha(readFileSync('offline-worker.js')),'7047be91bfad295379b4df06e5514417f9629361849adcd5cfad17236c51a620');
+          const html=readFileSync('index.html','utf8');
+          assert.ok(html.includes('<meta name="robots" content="noindex,nofollow">'));
+          for(const file of ['style.css','play.js']) {
+            const token=blob(readFileSync('src/'+file)).slice(0,12);
+            assert.ok(html.includes('./src/'+file+'?v='+token),'stale '+file+' token');
+          }
+          console.log('Exact offline package:',list.length,'files',bytes,'bytes',manifest.version);
+          NODE

@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "gameId": "dr-gary-pringle",
+  "version": "a66d9ca1ea7b7794ac932a626891e4b24b327248534939325d7b671d6b6f588a",
+  "entry": "index.html",
+  "files": [
+    {
+      "path": "assets/device.glb",
+      "bytes": 487300,
+      "sha256": "f2839de5820daf2e2e58e1b3fc39fd32d21db1c31696241b094bfea84fcfc9bb"
+    },
+    {
+      "path": "assets/door.glb",
+      "bytes": 884288,
+      "sha256": "d88fe340379e989d5d6cdbaded742260d2b3a13fa2a40762bfa3695ce8073b91"
+    },
+    {
+      "path": "assets/equipment.glb",
+      "bytes": 608984,
+      "sha256": "2c9f694f2620046e8a695c42f6a5bea9d71348939de2d615f2629305d8e33614"
+    },
+    {
+      "path": "assets/fonts/Asimovian-Regular.ttf",
+      "bytes": 65804,
+      "sha256": "bd87eaaf121a062a74bea69f5bc45c27459ee664ddf8bf98c1e2683e9b034e04"
+    },
+    {
+      "path": "assets/fonts/Iceland-Regular.ttf",
+      "bytes": 35904,
+      "sha256": "b2a48870bc3bc4910647209d29a732c6957f2f412e0cebdf27278f831827dc83"
+    },
+    {
+      "path": "assets/gary.glb",
+      "bytes": 335688,
+      "sha256": "224016b74cd68578b2c285cf2bc4d95d352c01eddcd8c1edc06cafe31aeb870f"
+    },
+    {
+      "path": "assets/posters/clock.webp",
+      "bytes": 261964,
+      "sha256": "ebaf6d087b46154366c22a34bf9604f1b154521fe26e0b3c962bcc8bc9051aec"
+    },
+    {
+      "path": "assets/posters/going-home.webp",
+      "bytes": 260628,
+      "sha256": "47d4b77416f4c42cdaa4af8ff87e9397ce7a4a5f99e70817fae94e6f0c63d14e"
+    },
+    {
+      "path": "assets/posters/lunch.webp",
+      "bytes": 232350,
+      "sha256": "0cfaeacfcc83a0fa0cfe76f4515bb47e70766add85101bc4c1bc4a4d7260d6cf"
+    },
+    {
+      "path": "assets/posters/personnel.webp",
+      "bytes": 247610,
+      "sha256": "88a6b66ae449786633b7308b7a05780be65fa0a649a5d02487635fdb4222de58"
+    },
+    {
+      "path": "assets/posters/reset.webp",
+      "bytes": 283448,
+      "sha256": "81a8f223566cfb9473f7096d18a5181cf388fcdfb104944dd26e5435b5df9d39"
+    },
+    {
+      "path": "assets/posters/security.webp",
+      "bytes": 302722,
+      "sha256": "029a654b6a51ed981d90055d2e97b4da23561202fe10c393bf254479f630731e"
+    },
+    {
+      "path": "assets/props.bin",
+      "bytes": 867360,
+      "sha256": "c14d990b47777e81204677343aab86b6b49b800638be224ea824aaf9098e796c"
+    },
+    {
+      "path": "ceiling.bin",
+      "bytes": 663552,
+      "sha256": "942f3d32d37e59ef9189264552966ae24bb2f655a735e8d8e792a2f01126c2b3"
+    },
+    {
+      "path": "cover.webp",
+      "bytes": 65724,
+      "sha256": "4095101c66c3eae991c61d66b86c93888f9319532d1d613cf51e62c65acc8df5"
+    },
+    {
+      "path": "floor.bin",
+      "bytes": 663552,
+      "sha256": "6200c340e4db2d50e82993bd469cbb179a4c6f8479dd6da4c87ac1e860541854"
+    },
+    {
+      "path": "front.bin",
+      "bytes": 294912,
+      "sha256": "0afd20ec59a4a6a8fc9d611e3ea050416fe94af8b33dc08151229765cef7c0a2"
+    },
+    {
+      "path": "hub.config.json",
+      "bytes": 385,
+      "sha256": "f1130709953b44aa6a9391914ade95a7ad8eb833255a61d09c6fd5aa705578e4"
+    },
+    {
+      "path": "index.html",
+      "bytes": 926,
+      "sha256": "3c2bea519ec828b967e0e7ba1f41cb07e777356b119373e609abebbd9551c298"
+    },
+    {
+      "path": "rear.bin",
+      "bytes": 294912,
+      "sha256": "3cb3c5a55e23910ef755d80652128df31219d8d9e572bbd535e903b66af2ea85"
+    },
+    {
+      "path": "side.bin",
+      "bytes": 331776,
+      "sha256": "2f566c40b5234a3a0ab53e74414d6a8808944aaafb1977b2a86a2b5948c61b73"
+    },
+    {
+      "path": "src/borrowed-time.json",
+      "bytes": 628,
+      "sha256": "823dc928cf6340222b1dc502db9c89471ea1fd603d458bfb27a68ab96ec74742"
+    },
+    {
+      "path": "src/calibration.json",
+      "bytes": 285,
+      "sha256": "a54b9c6696774f065a6f3b3c4f51fa2d366fc0f6bf3caaf0129d955f57f444fd"
+    },
+    {
+      "path": "src/counterweight.json",
+      "bytes": 549,
+      "sha256": "614bba822f7634f720af95e11e52fd0cf7b3c3172325203b01460914673e3724"
+    },
+    {
+      "path": "src/crossing.json",
+      "bytes": 426,
+      "sha256": "667ed5159c7c699aa0c4c7f284a10811278f24ebcd4f17da3ce9c23c23d5f9ef"
+    },
+    {
+      "path": "src/dead-weight.json",
+      "bytes": 385,
+      "sha256": "93144cb7eaaba0efe8a65bec2bc857b7da24d6b0760c75559d3d503142d9497b"
+    },
+    {
+      "path": "src/echo.json",
+      "bytes": 368,
+      "sha256": "cc9cff2289c9f1a2469880357440087b1b266af0f895b88c29997f9d2bd3b449"
+    },
+    {
+      "path": "src/ending.json",
+      "bytes": 1275,
+      "sha256": "9e0f98e57369a7c60f86ce4ed7b8efef457974fb839c75a35452afe4d4eeb352"
+    },
+    {
+      "path": "src/finale.json",
+      "bytes": 644,
+      "sha256": "ac33b31e709e390c793c32200b7400cf297e1502ed1d0d7d987c85e0205d81ef"
+    },
+    {
+      "path": "src/first-steps.json",
+      "bytes": 395,
+      "sha256": "a5835fea16ac63f3923dc26eaa5fa0fe74a26751b5fa0aea6e9139cbd1514657"
+    },
+    {
+      "path": "src/handover.json",
+      "bytes": 495,
+      "sha256": "da9a8a1fb4202c912df4ecb7ab2622706e7e1ac29a7be7485b4ecd4303236e18"
+    },
+    {
+      "path": "src/intro.json",
+      "bytes": 6214,
+      "sha256": "c94f2257180fce1f8306c7413377ab2c26071d411ec01c547a01470f9831b17f"
+    },
+    {
+      "path": "src/last-shutter.json",
+      "bytes": 657,
+      "sha256": "53f90595c21ac98702a80ecccc20d9aa686b7e4fb9f907f46aeed146378e65fa"
+    },
+    {
+      "path": "src/lost-property.json",
+      "bytes": 534,
+      "sha256": "b79fcd0c7e32c6497e05cb9e1c7992db5e09942d0bd9c318c98f6c5d9e40f299"
+    },
+    {
+      "path": "src/play.js",
+      "bytes": 3069673,
+      "sha256": "c7322e47282b9008bfb015bab1b5191c9aa512045b1573bb0e3d644b43d43314"
+    },
+    {
+      "path": "src/reroute.json",
+      "bytes": 448,
+      "sha256": "f3b15d6dfc5f8df96e2a0414a3728efe62ce5cbabb533941d96944cebc0eacd1"
+    },
+    {
+      "path": "src/return-fire.json",
+      "bytes": 486,
+      "sha256": "fdb52311b767f5a548524102c6f723e90ec688f1f0c4e558ee264f4458c9988d"
+    },
+    {
+      "path": "src/second-signature.json",
+      "bytes": 687,
+      "sha256": "d5c406854d8f897b1240f1e8911ccec4ba97f58282d0ad53ceaffcbb717d6e14"
+    },
+    {
+      "path": "src/second-thoughts.json",
+      "bytes": 520,
+      "sha256": "1de0a51f0be697b35f3bece1005b749ca0d113689a1e1c6e34d3be427784e2e1"
+    },
+    {
+      "path": "src/shift-change.json",
+      "bytes": 534,
+      "sha256": "f74224c3cf622dea45c8e8f27ba71d61b61b2f68f95e457d12ab70063eda0181"
+    },
+    {
+      "path": "src/short-measure.json",
+      "bytes": 489,
+      "sha256": "de2c9177d9d94006cc09d1809dd26ce8c224600552221e53feab734bf10aaaed"
+    },
+    {
+      "path": "src/style.css",
+      "bytes": 10014,
+      "sha256": "4db6f8763468b077ad7dcba9db3f4931a4bd6687d4bc0e110fb4ff53174498de"
+    },
+    {
+      "path": "src/the-elbow.json",
+      "bytes": 494,
+      "sha256": "64de56955f0c2318d63e2c3e74bab22a068f759d2ec039f4b13c91acdea97ebe"
+    },
+    {
+      "path": "vendor/ASSETS.md",
+      "bytes": 3453,
+      "sha256": "2faab89ca1b065970857f287df080ef0a3ac31b6d4c321f93074114f1edd1c63"
+    },
+    {
+      "path": "vendor/Asimovian-OFL.txt",
+      "bytes": 4394,
+      "sha256": "26e2c22734ef964801002595098bc0473a04b14112f9a003acb4959c3dd2046b"
+    },
+    {
+      "path": "vendor/Iceland-OFL.txt",
+      "bytes": 4384,
+      "sha256": "a3a5762f09e7c73e6cba464eea4fd464671a57ef9c27bd5933cdb1d4d26d3433"
+    },
+    {
+      "path": "vendor/rapier-Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "vendor/three-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    }
+  ],
+  "totalBytes": 10310659
+}

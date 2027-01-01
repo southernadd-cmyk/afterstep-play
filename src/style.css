@@ -124,3 +124,6 @@ body.contrast .tags>span{background:#000;color:#fff}
 
 /* Keep external-reader announcements out of the visual layout. */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* Device speech availability is explicit during an installed/offline game. */
+#offline-speech:not([hidden]){display:block;font:inherit;font-size:clamp(12px,1.6vh,16px);margin:0 0 .3vh;color:var(--hi,#a3f6ff);letter-spacing:normal}
